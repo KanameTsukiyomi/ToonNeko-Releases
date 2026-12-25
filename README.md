@@ -1,6 +1,6 @@
 # ToonNeko — Descargas
 
-Descargador portable para Windows (estilo **HaruNeko / HakuNeko**) de webtoons, manhwas, manhuas y mangas.
+Descargador instalable para Windows (estilo **HaruNeko / HakuNeko**) de webtoons, manhwas, manhuas y mangas.
 
 ## Sitios soportados
 - Funbe (펀비)
@@ -11,9 +11,9 @@ Descargador portable para Windows (estilo **HaruNeko / HakuNeko**) de webtoons, 
 - Dumanwu (读漫屋)
 - Conector genérico / URL directa
 
-## Descarga
+## Descarga e instalación
 Ve a la sección **[Releases](../../releases/latest)** y descarga:
-- **`ToonNeko.exe`** (ejecutable portable para Windows, no requiere instalación)
+- **`ToonNeko-Setup-1.0.0.exe`** (instalador para Windows con accesos directos y desinstalador)
 - **`LEEME.txt`** (guía rápida de uso)
 
 ## Formatos de salida
